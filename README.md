@@ -14,6 +14,12 @@ I am Marcel Maurer, a self-taught Python and machine learning developer. In this
 | ML experimentation notebook | Data exploration, classification experiments and evaluation plots | [OwnVersion.ipynb](Projects/OwnVersion.ipynb) |
 | BRUNNO | Local GGUF models, llama.cpp processes, model configuration and context handling | [AI_Agent](AI_Agent/) |
 
+## Practice files
+
+The `Practice/` folder contains my personal practice notebooks for experimenting with neural-network and deep-learning topics.
+
+- [`NNPractice.ipynb`](Practice/NNPractice.ipynb)
+
 ## Machine learning workflow
 
 The three classification scripts share a configurable workflow:
