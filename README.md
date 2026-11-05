@@ -18,7 +18,7 @@ I am Marcel Maurer, a self-taught Python and machine learning developer. In this
 
 The `Practice/` folder contains my personal practice notebooks for experimenting with neural-network and deep-learning topics.
 
-I repeatedly worked through these exercises on my own, without outside help, to learn machine learning. They document the practice that helped me build my current knowledge and understanding of ML.
+I repeatedly worked through these exercises on my own, without outside help, to learn machine learning. Some notebooks are among my very first practice files; together, they document the work that helped me build my current knowledge and understanding of ML.
 
 - [`NNPractice.ipynb`](Practice/NNPractice.ipynb)
 
