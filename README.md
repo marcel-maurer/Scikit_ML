@@ -12,6 +12,7 @@ I am Marcel Maurer, a self-taught Python and machine learning developer. In this
 | Credit card fraud detection | Imbalanced classification, optional oversampling and precision/recall evaluation | [CreditFraud.py](Projects/RefactoredVersions/CreditFraud.py) |
 | Bank customer churn | Configurable model comparisons and CSV/ZIP dataset loading | [BankChurn.py](Projects/RefactoredVersions/BankChurn.py) |
 | ML experimentation notebook | Data exploration, classification experiments and evaluation plots | [OwnVersion.ipynb](Projects/OwnVersion.ipynb) |
+| 3DPrimeAgent | Reinforcement-learning prototype with a PyTorch dueling network, replay-buffer design and visual game-control environment | [Project overview](Projects/3DPrimeAgent/README.md) |
 | BRUNNO | Local GGUF models, llama.cpp processes, model configuration and context handling | [AI_Agent](AI_Agent/) |
 
 ## Practice files
