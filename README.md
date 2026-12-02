@@ -8,12 +8,13 @@ I am Marcel Maurer, a self-taught Python and machine learning developer. In this
 
 | Project | What to look at | Code |
 | --- | --- | --- |
-| Titanic survival prediction | Mixed numerical/categorical data, preprocessing pipelines and binary classification | [Titanic_Disaster.py](Projects/RefactoredVersions/Titanic_Disaster.py) |
-| Credit card fraud detection | Imbalanced classification, optional oversampling and precision/recall evaluation | [CreditFraud.py](Projects/RefactoredVersions/CreditFraud.py) |
-| Bank customer churn | Configurable model comparisons and CSV/ZIP dataset loading | [BankChurn.py](Projects/RefactoredVersions/BankChurn.py) |
-| ML experimentation notebook | Data exploration, classification experiments and evaluation plots | [OwnVersion.ipynb](Projects/OwnVersion.ipynb) |
-| 3DPrimeAgent | Reinforcement-learning prototype with a PyTorch dueling network, replay-buffer design and visual game-control environment | [Project overview](Projects/3DPrimeAgent/README.md) |
-| BRUNNO | Local GGUF models, llama.cpp processes, model configuration and context handling | [AI_Agent](AI_Agent/) |
+| Titanic survival prediction | Mixed numerical/categorical data, preprocessing pipelines and binary classification | [Titanic_Disaster.py](RefactoredVersions/Titanic_Disaster.py) |
+| Credit card fraud detection | Imbalanced classification, optional oversampling and precision/recall evaluation | [CreditFraud.py](RefactoredVersions/CreditFraud.py) |
+| Bank customer churn | Configurable model comparisons and CSV/ZIP dataset loading | [BankChurn.py](RefactoredVersions/BankChurn.py) |
+| ML experimentation notebook | Data exploration, classification experiments and evaluation plots | [OwnVersion.ipynb](OwnVersion.ipynb) |
+| 3DPrimeAgent | Reinforcement-learning prototype with a PyTorch dueling network, replay-buffer design and visual game-control environment | [Project overview](3DPrimeAgent/README.md) |
+| BRUNNO | Local GGUF models, a PyQt5 desktop interface and model configuration | [AI_Agent](AI_Agent/) |
+| Blender add-on | Current Blender 5.x add-on source snapshot | [BlenderEngineCustomAddon](BlenderEngineCustomAddon/README.md) |
 
 ## Practice files
 
@@ -63,13 +64,13 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install numpy pandas scipy scikit-learn imbalanced-learn joblib matplotlib seaborn tqdm
-python Projects/RefactoredVersions/Titanic_Disaster.py
+python RefactoredVersions/Titanic_Disaster.py
 ```
 
-This installs the dependencies for the classical ML scripts. XGBoost is optional:
+The base requirements include the ML scripts, the BRUNNO desktop UI and local-model dependencies. Install optional extras such as XGBoost, PyQtWebEngine and pygame with:
 
 ```bash
-python -m pip install xgboost
+python -m pip install -r requirements-optional.txt
 ```
 
 The full [requirements.txt](requirements.txt) also includes the local AI dependencies, such as PyTorch and `llama-cpp-python`. BRUNNO needs its own local model files and llama.cpp setup.
@@ -85,15 +86,15 @@ The full [requirements.txt](requirements.txt) also includes the local AI depende
 Run the other scripts from the repository root:
 
 ```bash
-python Projects/RefactoredVersions/BankChurn.py
-python Projects/RefactoredVersions/CreditFraud.py
+python RefactoredVersions/BankChurn.py
+python RefactoredVersions/CreditFraud.py
 ```
 
 Each script has a `Config` dataclass and a `main()` function. Adjust dataset paths, target names, fold counts, search iterations and sampling settings there. Relative dataset paths are resolved from the repository root. For ZIP files containing multiple matching CSVs, set `csv_member` explicitly.
 
 The default scripts enable cross-validation and hyperparameter search, which can take time, especially on the fraud dataset. For an initial run, set `use_grid=False` and `compare_feature_engineering=False` in `main()`; reduce `n_jobs` if needed.
 
-To use the notebook, install JupyterLab, open [OwnVersion.ipynb](Projects/OwnVersion.ipynb), set `CONFIG.csv_path` to your dataset and run the cells in order. Its default path still points to my local development machine.
+To use the notebook, install JupyterLab, open [OwnVersion.ipynb](OwnVersion.ipynb), set `CONFIG.csv_path` to your dataset and run the cells in order. Its default path still points to my local development machine.
 
 ## BRUNNO — local AI project
 
@@ -108,7 +109,7 @@ BRUNNO explores how to connect local inference, model configuration and applicat
 - Requests to a local OpenAI-compatible chat endpoint.
 - Loading external personality/context files and simple JSON-based memory handling.
 
-The modules are experimental and still need integration work; the repository does not currently provide a complete desktop application or a finished agent framework.
+The modules and desktop interface are experimental and are not a finished production framework. The PyQt5 desktop interface is in AI_Agent/MainUI.py and is **100% vibe-coded with AI tools**.
 
 Local paths are configured through `AgentConfigs.py` and environment variables:
 
@@ -123,12 +124,13 @@ Model weights and private context files are not included. See [AI_Agent/README.m
 
 | Location | Contents |
 | --- | --- |
-| [Projects/RefactoredVersions](Projects/RefactoredVersions/) | Configurable classification scripts |
-| [Projects/OwnVersion.ipynb](Projects/OwnVersion.ipynb) | Interactive ML experiments |
-| [AI_Agent](AI_Agent/) | BRUNNO local LLM modules |
+| [RefactoredVersions](RefactoredVersions/) | Configurable classification scripts |
+| [OwnVersion.ipynb](OwnVersion.ipynb) | Interactive ML experiments |
+| [AI_Agent](AI_Agent/) | BRUNNO local LLM modules and desktop UI |
 | [CSVData](CSVData/) | Included datasets and external dataset references |
 | [MLUtilitys/MLUtilitys.py](MLUtilitys/MLUtilitys.py) | Experimental ML code generator |
-| [courses/Udemy](courses/Udemy/) | Course certificates and learning records |
+| [Zertificates](Zertificates/) | Course certificates and learning records |
+| [BlenderEngineCustomAddon](BlenderEngineCustomAddon/README.md) | Blender add-on source snapshot |
 
 ## Tools used
 

@@ -10,11 +10,13 @@ joblib
 matplotlib
 seaborn
 
-# Utilities / local AI
+# Utilities and local AI
 tqdm
 requests
 torch
 llama-cpp-python
 
-# Optional model used by the refactored ML project scripts
-xgboost
+# BRUNNO desktop interface
+PyQt5
+
+# Blender add-on: install and run inside Blender 5.x; bpy is bundled with Blender.

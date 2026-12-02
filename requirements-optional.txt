@@ -1,0 +1,4 @@
+# Optional packages for additional model and UI features
+xgboost
+PyQtWebEngine
+pygame
