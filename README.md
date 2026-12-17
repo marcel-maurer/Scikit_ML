@@ -1,4 +1,4 @@
-# Marcel Maurer | Python, Machine Learning & Local AI
+# Python, Machine Learning & Local AI
 
 I build Python tools for applied machine learning, local AI and Blender workflows. This portfolio collects working examples, source snapshots and clearly labeled experiments.
 
